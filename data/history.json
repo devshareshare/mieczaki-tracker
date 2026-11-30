@@ -6122,5 +6122,76 @@
         "comments": 1207
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-30T19:10:19.180572+00:00",
+    "contestants": [
+      {
+        "handle": "maquk_mieczaki",
+        "followers": 51500,
+        "posts": 22,
+        "comments": 1295
+      },
+      {
+        "handle": "dori_mieczaki",
+        "followers": 37000,
+        "posts": 80,
+        "comments": 1612
+      },
+      {
+        "handle": "filip_mieczaki",
+        "followers": 50700,
+        "posts": 82,
+        "comments": 1863
+      },
+      {
+        "handle": "magda_mieczaki",
+        "followers": 55700,
+        "posts": 61,
+        "comments": 1241
+      },
+      {
+        "handle": "oktawia_mieczaki",
+        "followers": 54000,
+        "posts": 109,
+        "comments": 1982
+      },
+      {
+        "handle": "pamelka_mieczaki",
+        "followers": 67600,
+        "posts": 53,
+        "comments": 2125
+      },
+      {
+        "handle": "patrycja_mieczaki",
+        "followers": 17800,
+        "posts": 87,
+        "comments": 1393
+      },
+      {
+        "handle": "pati_mieczaki",
+        "followers": 66200,
+        "posts": 50,
+        "comments": 1711
+      },
+      {
+        "handle": "patrykbutrym_mieczaki",
+        "followers": 37900,
+        "posts": 41,
+        "comments": 856
+      },
+      {
+        "handle": "stachu_goggins_mieczaki",
+        "followers": 42800,
+        "posts": 35,
+        "comments": 1265
+      },
+      {
+        "handle": "wiktor_mieczaki",
+        "followers": 63900,
+        "posts": 24,
+        "comments": 1207
+      }
+    ]
   }
 ]
