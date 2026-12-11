@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-30T20:49:58.274196+00:00",
+  "timestamp": "2026-12-11T14:55:25.246095+00:00",
   "contestants": [
     {
       "id": "nadia_mieczaki",
       "name": "Nadia Oterska",
       "handle": "nadia_mieczaki",
       "followers": 14300,
-      "posts": 71,
+      "posts": 70,
       "avatar": "./avatars/nadia_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/nadia_mieczaki/"
     },
@@ -14,7 +14,7 @@
       "id": "mikolaj_mieczaki",
       "name": "Mikołaj Regewicz",
       "handle": "mikolaj_mieczaki",
-      "followers": 22800,
+      "followers": 22900,
       "posts": 36,
       "avatar": "./avatars/mikolaj_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/mikolaj_mieczaki/"
@@ -23,8 +23,8 @@
       "id": "oliwia_mieczaki",
       "name": "Oliwia Płodzień",
       "handle": "oliwia_mieczaki",
-      "followers": 15100,
-      "posts": 28,
+      "followers": 15300,
+      "posts": 29,
       "avatar": "./avatars/oliwia_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/oliwia_mieczaki/"
     }
