@@ -81,3 +81,45 @@ export function getGrowthChartData(
 
   return { labels, datasets };
 }
+
+export function mergeCurrentSnapshotsIntoHistory(
+  history: HistorySnapshot[],
+  ...snapshots: LatestSnapshot[]
+): HistorySnapshot[] {
+  if (snapshots.length === 0) {
+    return [...history];
+  }
+
+  const timestamp = snapshots.reduce(
+    (latest, snapshot) =>
+      new Date(snapshot.timestamp).getTime() > new Date(latest).getTime()
+        ? snapshot.timestamp
+        : latest,
+    snapshots[0].timestamp,
+  );
+  const currentContestants = new Map<
+    string,
+    HistorySnapshot["contestants"][number]
+  >();
+
+  for (const snapshot of snapshots) {
+    for (const contestant of snapshot.contestants) {
+      currentContestants.set(contestant.handle, {
+        handle: contestant.handle,
+        followers: contestant.followers,
+        posts: contestant.posts,
+      });
+    }
+  }
+
+  const currentDate = timestamp.slice(0, 10);
+  return [
+    ...history.filter(
+      (snapshot) => snapshot.timestamp.slice(0, 10) !== currentDate,
+    ),
+    {
+      timestamp,
+      contestants: Array.from(currentContestants.values()),
+    },
+  ];
+}

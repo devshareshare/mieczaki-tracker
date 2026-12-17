@@ -7,7 +7,10 @@ import { renderFooter } from "./components/Footer";
 import { renderHeader } from "./components/Header";
 import { renderPodium } from "./components/Podium";
 import { renderTileGrid } from "./components/TileGrid";
-import { getRankedContestants } from "./services/dataService";
+import {
+  getRankedContestants,
+  mergeCurrentSnapshotsIntoHistory,
+} from "./services/dataService";
 import "./styles/main.css";
 import type { HistorySnapshot, LatestSnapshot } from "./types/data";
 
@@ -19,13 +22,19 @@ function initApp(): void {
   const latest = latestData as LatestSnapshot;
   const history = historyData as HistorySnapshot[];
   const rankedContestants = getRankedContestants(latest);
-  const exMieczaki = getRankedContestants(exMieczakiData as LatestSnapshot);
+  const exSnapshot = exMieczakiData as LatestSnapshot;
+  const exMieczaki = getRankedContestants(exSnapshot);
+  const chartHistory = mergeCurrentSnapshotsIntoHistory(
+    history,
+    latest,
+    exSnapshot,
+  );
 
   renderHeader(app, rankedContestants, latest);
   renderPodium(app, rankedContestants);
   renderTileGrid(app, rankedContestants);
   renderExMieczaki(app, exMieczaki);
-  renderCharts(app, history, latest);
+  renderCharts(app, chartHistory, latest);
   renderFooter(app);
 }
 

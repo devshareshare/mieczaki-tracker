@@ -1,4 +1,5 @@
 import Chart from "chart.js/auto";
+import type { ScriptableContext } from "chart.js";
 import { getGrowthChartData } from "../services/dataService";
 import type { HistorySnapshot, LatestSnapshot } from "../types/data";
 
@@ -113,7 +114,19 @@ function initTrajectoryChart(
       backgroundColor: color,
       borderWidth: 2,
       tension: 0.2,
-      pointRadius: chartData.labels.length > 20 ? 0 : 3,
+      pointRadius: (context: ScriptableContext<"line">) => {
+        const data = context.dataset.data;
+        if (chartData.labels.length <= 20) return 3;
+        if (context.raw == null) return 0;
+
+        const index = context.dataIndex;
+        const isEdge =
+          index === 0 ||
+          index === data.length - 1 ||
+          data[index - 1] == null ||
+          data[index + 1] == null;
+        return isEdge ? 3 : 0;
+      },
       pointHoverRadius: 6,
     };
   });
@@ -231,10 +244,13 @@ function initTrajectoryChart(
         const newData = getGrowthChartData(currentHistory);
 
         chart.data.labels = newData.labels;
-        for (let idx = 0; idx < newData.datasets.length; idx++) {
-          if (chart.data.datasets[idx]) {
-            chart.data.datasets[idx].data = newData.datasets[idx].data;
-          }
+        const datasetsByLabel = new Map(
+          newData.datasets.map((dataset) => [dataset.label, dataset.data]),
+        );
+        for (const dataset of chart.data.datasets) {
+          dataset.data =
+            datasetsByLabel.get(dataset.label ?? "") ??
+            newData.labels.map(() => null);
         }
         chart.update();
       });

@@ -3,6 +3,7 @@ import {
   getGrowthChartData,
   getMilestoneProgress,
   getRankedContestants,
+  mergeCurrentSnapshotsIntoHistory,
 } from "../src/services/dataService";
 import type { HistorySnapshot, LatestSnapshot } from "../src/types/data";
 
@@ -181,6 +182,54 @@ describe("dataService", () => {
       );
 
       expect(oliwiaDataset?.data).toEqual([13000, null]);
+    });
+  });
+
+  describe("mergeCurrentSnapshotsIntoHistory", () => {
+    it("adds current former-contestant metrics to the latest history snapshot", () => {
+      const history: HistorySnapshot[] = [
+        {
+          timestamp: "2026-12-17T10:00:00.000Z",
+          contestants: [
+            { handle: "pamelka_mieczaki", followers: 68000, posts: 55 },
+          ],
+        },
+      ];
+      const active: LatestSnapshot = {
+        timestamp: "2026-12-17T12:00:00.000Z",
+        contestants: [mockLatest.contestants[1]],
+      };
+      const ex: LatestSnapshot = {
+        timestamp: "2026-12-17T12:30:00.000Z",
+        contestants: [
+          {
+            id: "oliwia_mieczaki",
+            name: "Oliwia Płodzień",
+            handle: "oliwia_mieczaki",
+            followers: 15300,
+            posts: 29,
+            avatar: "./avatars/oliwia_mieczaki.jpg",
+            instagramUrl: "https://www.instagram.com/oliwia_mieczaki/",
+          },
+        ],
+      };
+
+      const merged = mergeCurrentSnapshotsIntoHistory(history, active, ex);
+
+      expect(merged).toHaveLength(1);
+      expect(merged[0].timestamp).toBe(ex.timestamp);
+      expect(merged[0].contestants).toEqual([
+        {
+          handle: "pamelka_mieczaki",
+          followers: 33000,
+          posts: 145,
+        },
+        {
+          handle: "oliwia_mieczaki",
+          followers: 15300,
+          posts: 29,
+        },
+      ]);
     });
   });
 });
