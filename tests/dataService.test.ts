@@ -162,5 +162,25 @@ describe("dataService", () => {
     it("handles empty history", () => {
       expect(getGrowthChartData([])).toEqual({ labels: [], datasets: [] });
     });
+
+    it("uses null instead of zero when a contestant is absent from a snapshot", () => {
+      const history: HistorySnapshot[] = [
+        {
+          timestamp: "2026-07-01T00:00:00.000Z",
+          contestants: [{ handle: "oliwia_mieczaki", followers: 13000, posts: 20 }],
+        },
+        {
+          timestamp: "2026-07-02T00:00:00.000Z",
+          contestants: [{ handle: "pamelka_mieczaki", followers: 20000, posts: 30 }],
+        },
+      ];
+
+      const chartData = getGrowthChartData(history);
+      const oliwiaDataset = chartData.datasets.find(
+        (dataset) => dataset.handle === "oliwia_mieczaki",
+      );
+
+      expect(oliwiaDataset?.data).toEqual([13000, null]);
+    });
   });
 });

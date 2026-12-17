@@ -10,7 +10,7 @@ const TARGET_GOAL = 100000;
 export interface GrowthChartDataset {
   handle: string;
   label: string;
-  data: number[];
+  data: Array<number | null>;
 }
 
 export interface GrowthChartData {
@@ -69,7 +69,7 @@ export function getGrowthChartData(
   const datasets: GrowthChartDataset[] = Array.from(handles).map((handle) => {
     const data = sortedHistory.map((snapshot) => {
       const contestant = snapshot.contestants.find((c) => c.handle === handle);
-      return contestant ? contestant.followers : 0;
+      return contestant ? contestant.followers : null;
     });
 
     return {

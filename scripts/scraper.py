@@ -26,7 +26,6 @@ MIN_PLAUSIBLE_FOLLOWERS = 1000  # reject mirror garbage below this as a glitch
 
 CONTESTANT_HANDLES = [
     "maquk_mieczaki",
-    "dori_mieczaki",
     "filip_mieczaki",
     "magda_mieczaki",
     "oktawia_mieczaki",
@@ -42,12 +41,14 @@ EX_MIECZAKI_HANDLES = [
     "nadia_mieczaki",
     "mikolaj_mieczaki",
     "oliwia_mieczaki",
+    "dori_mieczaki",
 ]
 
 EX_MIECZAKI_NAMES = {
     "nadia_mieczaki": "Nadia Oterska",
     "mikolaj_mieczaki": "Mikołaj Regewicz",
     "oliwia_mieczaki": "Oliwia Płodzień",
+    "dori_mieczaki": 'Dorota "Dori" Kaczmarek',
 }
 
 USER_AGENTS = [
@@ -692,7 +693,7 @@ def run_scraper(project_root: Path | str | None = None) -> None:
     for handle in EX_MIECZAKI_HANDLES:
         ua = get_random_user_agent()
         scraped = fetch_instagram_profile(handle, user_agent=ua, env=env)
-        existing = existing_ex.get(handle)
+        existing = existing_ex.get(handle) or existing_latest.get(handle)
         merged = merge_contestant_data(existing, scraped, handle)
         updated_ex.append(
             {

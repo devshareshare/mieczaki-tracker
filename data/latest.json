@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T12:26:14.792679+00:00",
+  "timestamp": "2026-12-17T12:33:42.915773+00:00",
   "contestants": [
     {
       "id": "maquk_mieczaki",
@@ -10,16 +10,6 @@
       "avatar": "./avatars/maquk_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/maquk_mieczaki/",
       "comments": 1295
-    },
-    {
-      "id": "dori_mieczaki",
-      "name": "Dorota \"Dori\" Kaczmarek",
-      "handle": "dori_mieczaki",
-      "followers": 36900,
-      "posts": 83,
-      "avatar": "./avatars/dori_mieczaki.jpg",
-      "instagramUrl": "https://www.instagram.com/dori_mieczaki/",
-      "comments": 1612
     },
     {
       "id": "filip_mieczaki",

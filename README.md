@@ -29,24 +29,22 @@ The application is deployed automatically to **GitHub Pages**. A `@reboot` cron 
 
 ---
 
-## 👥 Tracked Contestants (12)
+## 👥 Current Contestants (10)
 
 | Rank | Handle | Name | Followers | Posts |
 |---|---|---|---|---|
-| **#1** | [@pamelka_mieczaki](https://instagram.com/pamelka_mieczaki) | Pamela Kiedrowicz | ~48.0k | 29 |
-| **#2** | [@pati_mieczaki](https://instagram.com/pati_mieczaki) | Patrycja "Pati" Tomaszewska | ~44.0k | 24 |
-| **#3** | [@stachu_goggins_mieczaki](https://instagram.com/stachu_goggins_mieczaki) | Stanisław "Stachu" Dybowski | ~39.1k | 25 |
-| **#4** | [@wiktor_mieczaki](https://instagram.com/wiktor_mieczaki) | Wiktor Woroniak | ~39.1k | 23 |
-| **#5** | [@maquk_mieczaki](https://instagram.com/maquk_mieczaki) | Dominik "Maquk" Makowiak | ~34.4k | 9 |
-| **#6** | [@filip_mieczaki](https://instagram.com/filip_mieczaki) | Filip Wrzosek | ~32.9k | 45 |
-| **#7** | [@magda_mieczaki](https://instagram.com/magda_mieczaki) | Magdalena Majewska | ~31.2k | 26 |
-| **#8** | [@dori_mieczaki](https://instagram.com/dori_mieczaki) | Dorota "Dori" Kaczmarek | ~27.1k | 49 |
-| **#9** | [@oktawia_mieczaki](https://instagram.com/oktawia_mieczaki) | Oktawia Juszczyk | ~26.5k | 75 |
-| **#10** | [@patrykbutrym_mieczaki](https://instagram.com/patrykbutrym_mieczaki) | Patryk Butrym | ~21.8k | 26 |
-| **#11** | [@oliwia_mieczaki](https://instagram.com/oliwia_mieczaki) | Oliwia Płodzień | 9,862 | 17 |
-| **#12** | [@patrycja_mieczaki](https://instagram.com/patrycja_mieczaki) | Patrycja Bochyńska | 9,437 | 52 |
+| **#1** | [@pamelka_mieczaki](https://instagram.com/pamelka_mieczaki) | Pamela Kiedrowicz | ~68.8k | 55 |
+| **#2** | [@pati_mieczaki](https://instagram.com/pati_mieczaki) | Patrycja "Pati" Tomaszewska | ~66.6k | 54 |
+| **#3** | [@wiktor_mieczaki](https://instagram.com/wiktor_mieczaki) | Wiktor Woroniak | ~64.9k | 25 |
+| **#4** | [@magda_mieczaki](https://instagram.com/magda_mieczaki) | Magdalena Majewska | ~57.0k | 62 |
+| **#5** | [@oktawia_mieczaki](https://instagram.com/oktawia_mieczaki) | Oktawia Juszczyk | ~55.1k | 116 |
+| **#6** | [@filip_mieczaki](https://instagram.com/filip_mieczaki) | Filip Wrzosek | ~52.1k | 87 |
+| **#7** | [@maquk_mieczaki](https://instagram.com/maquk_mieczaki) | Dominik "Maquk" Makowiak | ~51.8k | 22 |
+| **#8** | [@stachu_goggins_mieczaki](https://instagram.com/stachu_goggins_mieczaki) | Stanisław "Stachu" Dybowski | ~42.6k | 35 |
+| **#9** | [@patrykbutrym_mieczaki](https://instagram.com/patrykbutrym_mieczaki) | Patryk Butrym | ~38.5k | 46 |
+| **#10** | [@patrycja_mieczaki](https://instagram.com/patrycja_mieczaki) | Patrycja Bochyńska | ~19.4k | 106 |
 
-*Follower counts ≥10k reflect Instagram's public 0.1K display precision; counts under 10k are exact. This table is a manual snapshot — the live site reads `data/latest.json`.*
+*Follower counts reflect Instagram's public 0.1K display precision. This manual snapshot was refreshed on 2026-12-17; the live site reads `data/latest.json`. Four former contestants are tracked separately in `data/ex-mieczaki.json`.*
 
 ---
 
