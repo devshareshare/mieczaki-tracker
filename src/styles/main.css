@@ -398,12 +398,15 @@ body {
 }
 
 .tile-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.25rem;
 }
 
 .tile-card {
+  flex: 1 1 280px;
+  max-width: 416px;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: 12px;
@@ -800,10 +803,6 @@ body {
   #app {
     padding: 1.5rem 1rem 3rem;
     gap: 2.5rem;
-  }
-
-  .tile-grid {
-    grid-template-columns: 1fr;
   }
 
   .footer-card {
