@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-17T12:33:42.915773+00:00",
+  "timestamp": "2026-12-20T11:20:46.026344+00:00",
   "contestants": [
     {
       "id": "nadia_mieczaki",
       "name": "Nadia Oterska",
       "handle": "nadia_mieczaki",
-      "followers": 14300,
-      "posts": 70,
+      "followers": 14400,
+      "posts": 71,
       "avatar": "./avatars/nadia_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/nadia_mieczaki/"
     },
@@ -14,8 +14,8 @@
       "id": "mikolaj_mieczaki",
       "name": "Mikołaj Regewicz",
       "handle": "mikolaj_mieczaki",
-      "followers": 23000,
-      "posts": 36,
+      "followers": 23200,
+      "posts": 37,
       "avatar": "./avatars/mikolaj_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/mikolaj_mieczaki/"
     },
@@ -32,8 +32,8 @@
       "id": "dori_mieczaki",
       "name": "Dorota \"Dori\" Kaczmarek",
       "handle": "dori_mieczaki",
-      "followers": 36900,
-      "posts": 83,
+      "followers": 37000,
+      "posts": 84,
       "avatar": "./avatars/dori_mieczaki.jpg",
       "instagramUrl": "https://www.instagram.com/dori_mieczaki/"
     }
